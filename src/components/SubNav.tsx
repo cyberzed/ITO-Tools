@@ -8,6 +8,7 @@ export default function SubNav({ toolId, title, pages }: { toolId: string; title
       {pages.map((page) => (
         <NavLink key={page.path} to={pageLink(toolId, page)} end={page.path === ""}>
           {page.title}
+          {page.beta && <span className="beta-badge">Beta</span>}
         </NavLink>
       ))}
     </nav>

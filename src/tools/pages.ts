@@ -4,6 +4,8 @@ export interface ToolPage {
   path: string;
   title: string;
   description: string;
+  /** Marks the page as a beta: it works, but it is not finished and feedback is welcome. */
+  beta?: boolean;
 }
 
 export const weighInPages: ToolPage[] = [
@@ -43,6 +45,16 @@ export const chiefMarshalPages: ToolPage[] = [
     path: "marshals-table",
     title: "Marshals' table",
     description: "Run the table for two to four athletes, with a clock and cards handed in.",
+  },
+];
+
+export const technicalControllerPages: ToolPage[] = [
+  { path: "", title: "Rules", description: "What the Technical Controller does, and the outfit rules in short." },
+  {
+    path: "outfit-check",
+    title: "Outfit check",
+    description: "Look at an athlete's outfit and decide whether it passes, and why not.",
+    beta: true,
   },
 ];
 

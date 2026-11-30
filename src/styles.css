@@ -365,6 +365,30 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
   font-weight: 700;
   vertical-align: 1px;
 }
+.beta-badge {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--warn);
+  color: var(--surface);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+.beta-note {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--warn);
+  border-left-width: 6px;
+  border-radius: 8px;
+  background: var(--warn-bg);
+  color: var(--fg);
+  font-weight: 600;
+}
+.beta-note .beta-badge { margin-left: 0; margin-right: 4px; }
+.beta-note a { color: var(--primary); }
 .whats-new { max-width: 42rem; }
 .whats-new a { color: var(--primary); }
 .release { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
@@ -471,6 +495,22 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
 .marshal-card { min-width: 0; padding: 4px; border-radius: 6px; }
 .marshal-card.on-clock { outline: 3px solid var(--primary); outline-offset: 3px; }
 .marshal-card .ac { margin-top: 0; }
+.outfit-panel {
+  display: grid;
+  place-items: center;
+  margin: 12px 0 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #f4f6fa;
+}
+.outfit-svg { display: block; width: 100%; max-width: 360px; height: auto; }
+.outfit-measure { display: flex; align-items: center; gap: 6px; margin: 4px 0 14px; }
+.outfit-faults { display: grid; gap: 12px; }
+.outfit-group { display: grid; gap: 4px; }
+.outfit-group strong { color: var(--muted); font-size: 0.85rem; }
+.weigh-in-form fieldset label.wrong { color: var(--bad); font-weight: 700; }
+.outfit-sub { margin: 8px 0 2px; font-weight: 600; }
 .weigh-in-result { margin-top: 16px; padding: 12px 16px; border-radius: 8px; }
 .weigh-in-result.ok { background: var(--ok-bg); }
 .weigh-in-result.bad { background: var(--bad-bg); }

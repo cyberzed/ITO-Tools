@@ -62,6 +62,7 @@ export default function ToolMenu({ tool }: { tool: Tool }) {
             <li key={page.path}>
               <NavLink to={pageLink(tool.id, page)} end={page.path === ""}>
                 {page.title}
+                {page.beta && <span className="beta-badge">Beta</span>}
                 <span>{page.description}</span>
               </NavLink>
             </li>
