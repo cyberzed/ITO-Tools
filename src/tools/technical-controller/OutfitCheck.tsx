@@ -1,6 +1,7 @@
 import { useState } from "react";
 import HandFigure from "../../components/HandFigure";
 import OutfitFigure from "../../components/OutfitFigure";
+import { REPO_URL } from "../../repo";
 import {
   faultById,
   faultsForKind,
@@ -53,6 +54,14 @@ export default function OutfitCheck() {
 
   return (
     <div className="weigh-in outfit">
+      <p className="beta-note">
+        <span className="beta-badge">Beta</span> This page is still being built, so expect rough edges. Tell us what
+        you think, or what looks wrong, in an{" "}
+        <a href={`${REPO_URL}/issues`} target="_blank" rel="noopener noreferrer">
+          issue on GitHub
+        </a>
+        .
+      </p>
       <p className="muted">
         You inspect the outfit before the athlete goes on the platform. Look at the picture and decide
         whether it passes. If it does not, tick every fault you see.

@@ -14,7 +14,7 @@ Write each line for the people who use the site, not for developers.
 
 ### Added
 - Technical Controller: a new tool in the top bar, with a Rules page on what the Technical Controller does and the outfit rules in short.
-- Technical Controller, Outfit check: look at a picture of an athlete's outfit, or a close-up of a hand, and decide whether it passes. Tick the faults you see, and get the rule behind each one, with the faults marked in the picture and the look-alikes that are allowed.
+- Technical Controller, Outfit check (beta): look at a picture of an athlete's outfit, or a close-up of a hand, and decide whether it passes. Tick the faults you see, and get the rule behind each one, with the faults marked in the picture and the look-alikes that are allowed. It is marked Beta while it is tested, so please tell us what you think.
 
 ## 0.5.5 - 2026-11-27
 

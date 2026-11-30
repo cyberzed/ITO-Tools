@@ -24,7 +24,7 @@ it("is the third tool, in the registry", () => {
 it("has a menu with the rules and the outfit check", () => {
   at("/technical-controller");
   const menu = screen.getByRole("navigation", { name: "Technical Controller pages" });
-  expect(Array.from(menu.querySelectorAll("a")).map((a) => a.textContent)).toEqual(["Rules", "Outfit check"]);
+  expect(Array.from(menu.querySelectorAll("a")).map((a) => a.textContent)).toEqual(["Rules", "Outfit checkBeta"]);
 });
 
 it("shows the duties and the outfit rules by default", () => {
@@ -40,5 +40,5 @@ it("shows the outfit check from the menu", () => {
   at("/technical-controller/outfit-check");
   expect(screen.getByRole("img")).toBeTruthy();
   expect(screen.getByRole("radio", { name: "Passes" })).toBeTruthy();
-  expect(active()).toEqual(["Outfit check"]);
+  expect(active()).toEqual(["Outfit checkBeta"]);
 });

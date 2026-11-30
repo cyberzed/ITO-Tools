@@ -365,6 +365,19 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
   font-weight: 700;
   vertical-align: 1px;
 }
+.beta-badge {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  vertical-align: 1px;
+}
+.beta-note { margin: 0 0 12px; padding: 8px 12px; border: 1px dashed var(--border); border-radius: 8px; }
+.beta-note .beta-badge { margin-left: 0; }
+.beta-note a { color: var(--primary); }
 .whats-new { max-width: 42rem; }
 .whats-new a { color: var(--primary); }
 .release { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border); }

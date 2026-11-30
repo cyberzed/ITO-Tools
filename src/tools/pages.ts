@@ -4,6 +4,8 @@ export interface ToolPage {
   path: string;
   title: string;
   description: string;
+  /** Marks the page as a beta: it works, but it is not finished and feedback is welcome. */
+  beta?: boolean;
 }
 
 export const weighInPages: ToolPage[] = [
@@ -52,6 +54,7 @@ export const technicalControllerPages: ToolPage[] = [
     path: "outfit-check",
     title: "Outfit check",
     description: "Look at an athlete's outfit and decide whether it passes, and why not.",
+    beta: true,
   },
 ];
 

@@ -91,7 +91,7 @@ it("builds a tool's own menu from the pages of the tool", () => {
       </MemoryRouter>,
     );
     const menu = screen.getByRole("navigation", { name: `${tool.title} pages` });
-    expect(Array.from(menu.querySelectorAll("a")).map((a) => a.textContent)).toEqual(tool.pages.map((p) => p.title));
+    expect(Array.from(menu.querySelectorAll("a")).map((a) => a.textContent)).toEqual(tool.pages.map((p) => p.title + (p.beta ? "Beta" : "")));
     cleanup();
   }
 });
