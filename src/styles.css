@@ -367,16 +367,27 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
 }
 .beta-badge {
   margin-left: 6px;
-  padding: 1px 6px;
-  border: 1px solid var(--border);
+  padding: 2px 8px;
   border-radius: 999px;
-  color: var(--muted);
-  font-size: 0.7rem;
-  font-weight: 700;
+  background: var(--warn);
+  color: var(--surface);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   vertical-align: 1px;
 }
-.beta-note { margin: 0 0 12px; padding: 8px 12px; border: 1px dashed var(--border); border-radius: 8px; }
-.beta-note .beta-badge { margin-left: 0; }
+.beta-note {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--warn);
+  border-left-width: 6px;
+  border-radius: 8px;
+  background: var(--warn-bg);
+  color: var(--fg);
+  font-weight: 600;
+}
+.beta-note .beta-badge { margin-left: 0; margin-right: 4px; }
 .beta-note a { color: var(--primary); }
 .whats-new { max-width: 42rem; }
 .whats-new a { color: var(--primary); }
